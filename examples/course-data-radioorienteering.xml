@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CourseData xmlns="http://www.orienteering.org/datastandard/3.0"
+            xmlns:ro="https://openardf.org/xml/radioorienteering/iof-extensions/1.0"
+            iofVersion="3.0"
+            creator="Radio Orienteering IOF XML Extensions example">
+  <Event>
+    <Name>Example Radio Orienteering Event</Name>
+  </Event>
+  <RaceCourseData>
+    <Control type="Start">
+      <Id>S</Id>
+      <Name language="en">Start</Name>
+      <Extensions>
+        <ro:ExclusionZone unit="m">750</ro:ExclusionZone>
+      </Extensions>
+    </Control>
+    <Control type="Control">
+      <Id>1</Id>
+      <Name language="en">Fox 1</Name>
+      <Extensions>
+        <ro:RadioControl role="Fox">
+          <ro:Frequency unit="MHz">3.579</ro:Frequency>
+          <ro:Modulation>CW</ro:Modulation>
+          <ro:Polarization>Vertical</ro:Polarization>
+          <ro:Power unit="W">1.5</ro:Power>
+          <ro:TransmitSchedule>Minute 1 of 5-minute cycle</ro:TransmitSchedule>
+          <ro:ExclusionZone unit="m">400</ro:ExclusionZone>
+        </ro:RadioControl>
+      </Extensions>
+    </Control>
+    <Control type="Control">
+      <Id>FB</Id>
+      <Name language="en">Finish Beacon</Name>
+      <Extensions>
+        <ro:RadioControl role="FinishBeacon">
+          <ro:Frequency unit="MHz">3.579</ro:Frequency>
+          <ro:Modulation>CW</ro:Modulation>
+        </ro:RadioControl>
+      </Extensions>
+    </Control>
+    <Control type="Finish">
+      <Id>F</Id>
+      <Name language="en">Finish</Name>
+      <Extensions>
+        <ro:ExclusionZone unit="m">400</ro:ExclusionZone>
+      </Extensions>
+    </Control>
+    <Course>
+      <Name>Example Course</Name>
+      <CourseControl type="Start">
+        <Control>S</Control>
+      </CourseControl>
+      <CourseControl type="Control">
+        <Control>1</Control>
+      </CourseControl>
+      <CourseControl type="Control">
+        <Control>FB</Control>
+      </CourseControl>
+      <CourseControl type="Finish">
+        <Control>F</Control>
+      </CourseControl>
+    </Course>
+  </RaceCourseData>
+</CourseData>
